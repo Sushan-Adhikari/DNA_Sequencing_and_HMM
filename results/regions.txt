@@ -1,0 +1,25 @@
+BRCA1 (NM_007294): 7088 bases, 41.8% G and C
+  poor state 39.8%, rich state 54.2%, gain 18.5
+  best gain in 99 shuffled copies 4.3, p = 0.01
+       1 to     89  rich  64.0%
+      90 to   5347  poor  40.3%
+    5348 to   5816  rich  55.0%
+    5817 to   6280  poor  40.7%
+    6281 to   6559  rich  55.9%
+    6560 to   7088  poor  34.6%
+
+BRCA2 (NM_000059): 11954 bases, 36.2% G and C
+  poor state 35.1%, rich state 56.6%, gain 33.0
+  best gain in 99 shuffled copies 7.6, p = 0.01
+       1 to    162  rich  64.2%
+     163 to  11487  poor  35.5%
+   11488 to  11771  rich  54.6%
+   11772 to  11954  poor  25.1%
+
+TP53 (NM_000546): 2512 bases, 53.4% G and C
+  poor state 36.8%, rich state 57.2%, gain 12.5
+  best gain in 99 shuffled copies 8.5, p = 0.01
+       1 to   2006  rich  54.8%
+    2007 to   2106  poor  27.0%
+    2107 to   2456  rich  57.1%
+    2457 to   2512  poor  25.0%
